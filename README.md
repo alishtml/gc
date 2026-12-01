@@ -1,2 +1,2 @@
-# grundoscafe
-My CSS
+# GC
+all my code n stuff
