@@ -12,15 +12,6 @@ body {
     line-height: 1.25em;
     text-transform: lowercase;
     }
-#banner {
-    position: absolute;
-    margin: -200px 0 0 0;
-    background: url(https://i.imgur.com/ECBlV7s.png) no-repeat;
-    background-size: 500px;
-    width: 735px;
-    height: 275px;
-    pointer-events: none
-    }
 #topgradient {
     background: url(https://i.imgur.com/1FD9oXX.png) repeat-x center top;
     top: 0;
@@ -332,7 +323,7 @@ strong {
     #userLookupContent {
         width: 700px;
         margin: 0 auto;
-        margin-top: 150px;
+        margin-top: 50px;
         gap: 0
         }
     #banner {
