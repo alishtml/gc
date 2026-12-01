@@ -1,6 +1,6 @@
 @import url(https://fonts.cdnfonts.com/css/dynapuff);
 @import url(https://fonts.cdnfonts.com/css/zen-maru-gothic);
-#sb_top, #sb_side, #page_banner, #page_footer, #aio_sidebar_placeholder, h2.ul--header, hr, .ul--collectionslabel, .ul--shield, .ul--sitetrophyname, .ul--sitetrophycap, .ul--gametrophyname {
+#userLookupDesc, #sb_top, #sb_side, #page_banner, #page_footer, #aio_sidebar_placeholder, h2.ul--header, hr, .ul--collectionslabel, .ul--shield, .ul--sitetrophyname, .ul--sitetrophycap, .ul--gametrophyname {
     display: none
     }
 body {
