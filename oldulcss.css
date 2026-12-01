@@ -62,9 +62,7 @@ body {
     content: url(https://i.imgur.com/QFvfHKr.png);
     width: 55px
     }
-.ul--tcgsimg {
-    content: url(https://grundoscafe.b-cdn.net/items/tcg_0169_CN01.gif)
-        width:55px; }
+
 #userLookupLinks img {
     display: flex;
     justify-content: center;
@@ -98,7 +96,7 @@ body {
 .ul--neogramimg {
     filter: hue-rotate(200deg)
     }
-.ul__tcgs, {
+.ul__tcgsimg, {
     filter: hue-rotate(200deg)
     }
 
