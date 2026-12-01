@@ -98,7 +98,7 @@ body {
 .ul--neogramimg {
     filter: hue-rotate(200deg)
     }
-.ul__tcgs {
+.ul__tcgs, .ul--tradesimg, .ul--auctionsimg, .ul--wishlistimg, .ul--scoresimg, .ul--neomailimg, . ul--neofriendimg {
     filter: hue-rotate(200deg)
     }
 .ul__link img:hover {
