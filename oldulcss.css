@@ -68,9 +68,6 @@ body {
 .ul--avatarstext, .ul--stampstext {
     margin-top: 2px
     }
-.ul--avatarsimg {
-    filter: hue-rotate(225deg)
-    }
 .ul--stampsimg {
     content: url(https://i.imgur.com/QFvfHKr.png);
     width: 55px
@@ -94,12 +91,6 @@ body {
     visibility: hidden;
     font-size: 0
     }
-.ul--neofriendimg {
-    background: no-repeat center/contain url(https://images.neopets.com/items/faerie_food_grape.gif);
-    height: auto;
-    object-position: -99999px;
-    margin-top: 5px
-    }
 .ul__neofriend .ul--linktext {
     margin: 5px 0 0 0
     }
@@ -111,20 +102,11 @@ body {
     content: "Neofriend";
     visibility: visible
     }
-.ul__trades img {
-    content: url(https://images.neopets.com/items/toy_faerie_princess.gif)
+.ul--neogramimg {
+    filter: hue-rotate(200deg)
     }
-.ul__auctions img {
-    content: url(https://images.neopets.com/items/fbo_faerie_music.gif)
-    }
-.ul__wishlist img {
-    content: url(https://grundoscafe.b-cdn.net/items/faeriepntbrush.gif)
-    }
-.ul__scores img {
-    content: url(https://grundoscafe.b-cdn.net/items/food_kougra_lolly.gif)
-    }
-.ul__neomail img {
-    content: url(https://images.neopets.com/items/toy_purpleshoy_plush.gif)
+.ul__tcgs {
+    filter: hue-rotate(200deg)
     }
 .ul__link img:hover {
     transform: scale(1) rotate(10deg)
