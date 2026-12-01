@@ -102,9 +102,7 @@ body {
     filter: hue-rotate(200deg)
     }
 
-.ul--stampsimg {
-       filter: hue-rotate(200deg)
-    }
+
 .ul--tradesimg {
      filter: hue-rotate(200deg)
     }
@@ -121,6 +119,9 @@ body {
       filter: hue-rotate(200deg)
     }
 .ul--neomailimg {
+      filter: hue-rotate(200deg)
+    }
+.ul--neofriendimg {
       filter: hue-rotate(200deg)
     }
 
