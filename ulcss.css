@@ -393,7 +393,7 @@ strong {
 .ul__Keroro::after {
     background-image: url(https://grundoscafe.b-cdn.net/items/greeble_green.gif)
     }
-.ul__Keroro::after, .ul__Carie::after, .ul__jlup::after, .ul__Anich, .ul__Raichu::after::, .ul__Tomy::after, .ul__Roof::after, .ul__Natsumi::after, .ul__Keroro::after
+.ul__Carie::after, .ul__jlup::after, .ul__Anich, .ul__Raichu::after::, .ul__Tomy::after, .ul__Roof::after, .ul__Natsumi::after, .ul__Keroro::after
 {    background-size: 50px 50px;
     background-color: #fff;
     display: block;
