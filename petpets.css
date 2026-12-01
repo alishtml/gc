@@ -46,7 +46,66 @@
 .ul__Keroro::after {
     background-image: url(https://grundoscafe.b-cdn.net/items/greeble_green.gif)
     }
-.ul__Carie::after, .ul__jlup::after, .ul__Anich::after, .ul__Raichu::after, .ul__Tomy::after, .ul__Roof::after, .ul__Natsumi::after, .ul__Kotone::after, .ul__Cy::after, .ul__Zapper::after, .ul__Arcanine::after, .ul__Aquali::after, .ul__Kirara::after, .ul__Denryu::after, .ul__Keroro::after {
+.ul__Aisu::after {
+    background-image: url(https://grundoscafe.b-cdn.net/items/pet_bluna.gif)
+    }
+.ul__Fullmetal::after {
+    background-image: url(https://grundoscafe.b-cdn.net/items/ukali_darigan.gif)
+}
+.ul__Evangelion::after {
+    background-image: url(https://grundoscafe.b-cdn.net/items/petpet_t5stopngo.gif)
+}
+.ul__Zee::after {
+    background-image: url(https://grundoscafe.b-cdn.net/items/yullie_black.gif)
+}
+.ul__Vanadiel::after {
+    background-image: url(https://grundoscafe.b-cdn.net/items/ukali_royal.gif)
+}
+.ul__Asuka::after {
+    background-image: url(https://grundoscafe.b-cdn.net/items/classic_bubbletea.gif)
+}
+.ul__Jinu::after {
+    background-image: url(https://grundoscafe.b-cdn.net/items/maccy_green.gif)
+}
+.ul__Edeah::after {
+    background-image: url(https://grundoscafe.b-cdn.net/items/faerie_petpet_feloreena.gif)
+}
+.ul__Tradechat::after {
+    background-image: url(https://grundoscafe.b-cdn.net/items/barbat_pink.gif)
+}
+.ul__Sugarmoon::after {
+    background-image: url(https://grundoscafe.b-cdn.net/items/carmariller_yellow.gif)
+}
+.ul__Kitasan::after {
+    background-image: url(https://grundoscafe.b-cdn.net/items/ona_plushie.gif)
+}
+.ul__Katseye::after {
+    background-image: url(https://grundoscafe.b-cdn.net/items/surzard_maraquan.gif)
+}
+.ul__Rume::after {
+    background-image: url(https://grundoscafe.b-cdn.net/items/Wain_Glowing.gif)
+}
+.ul__Nickie::after {
+    background-image: url(https://grundoscafe.b-cdn.net/items/mazzew_plushie.gif)
+}
+.ul__Wanpachi::after {
+    background-image: url(https://grundoscafe.b-cdn.net/items/feepit_spotted.gif)
+}
+.ul__Denki::after {
+    background-image: url(https://grundoscafe.b-cdn.net/items/gwalla_doodle.gif)
+}
+.ul__Miqote::after {
+    background-image: url(https://grundoscafe.b-cdn.net/items/schnelly_spotted.gif)
+}
+.ul__🍢::after {
+    background-image: url(https://grundoscafe.b-cdn.net/items/tasu_valentine.gif)
+}
+.ul__Carie::after, .ul__jlup::after, .ul__Anich::after, .ul__Raichu::after, .ul__Tomy::after, .ul__Roof::after, .ul__Natsumi::after, .ul__Kotone::after, 
+.ul__Cy::after, .ul__Zapper::after, .ul__Arcanine::after, .ul__Aquali::after, .ul__Kirara::after, 
+.ul__Denryu::after, .ul__Keroro::after, .ul__Aisu::after, .ul__Fullmetal::after, .ul__Evangelion::after, .ul__Zee::after, 
+.ul__Vanadiel::after, .ul__Asuka::after, .ul__Jinu::after, .ul__Edeah::after, .ul__Tradechat::after, .ul__Sugarmoon::after, .ul__Katseye::after, 
+.ul__Rume::after, .ul__Nickie::after, .ul__🍢::after, .ul__Wanpachi::after, .ul__Miqote::after, .ul__Denki::after
+{
     background-size: 50px 50px;
     background-color: #fff;
     display: block;
