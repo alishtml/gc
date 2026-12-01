@@ -98,9 +98,32 @@ body {
 .ul--neogramimg {
     filter: hue-rotate(200deg)
     }
-.ul__tcgs, .ul--tradesimg, .ul--auctionsimg, .ul--wishlistimg, .ul--scoresimg, .ul--neomailimg, . ul--neofriendimg {
+.ul__tcgs, {
     filter: hue-rotate(200deg)
     }
+
+.ul--stampsimg {
+       filter: hue-rotate(200deg)
+    }
+.ul--tradesimg {
+     filter: hue-rotate(200deg)
+    }
+.ul--auctionsimg {
+      filter: hue-rotate(200deg)
+    }
+.ul--wishlistimg {
+      filter: hue-rotate(200deg)
+    }
+.ul--scoresimg {
+       filter: hue-rotate(200deg)
+    }
+.ul--neogramimg {
+      filter: hue-rotate(200deg)
+    }
+.ul--neomailimg {
+      filter: hue-rotate(200deg)
+    }
+
 .ul__link img:hover {
     transform: scale(1) rotate(10deg)
     }
